@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "El Silbon - The Whistler",
+    "description": "Resource pack: custom model, textures and sounds for El Silbon.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "format_version": "1.8.0",
+  "sound_definitions": {
+    "silbon.whistle_far": {
+      "category": "hostile",
+      "min_distance": 24,
+      "sounds": [
+        { "name": "sounds/entity/silbon/whistle_far", "volume": 0.9 },
+        { "name": "sounds/entity/silbon/whistle_far_2", "volume": 0.9 }
+      ]
+    },
+    "silbon.whistle_hunt": {
+      "category": "hostile",
+      "min_distance": 8,
+      "sounds": [
+        { "name": "sounds/entity/silbon/whistle_hunt", "volume": 1.0 },
+        { "name": "sounds/entity/silbon/whistle_hunt_2", "volume": 1.0 }
+      ]
+    },
+    "silbon.kill.strike": {
+      "category": "hostile",
+      "sounds": [{ "name": "sounds/entity/silbon/kill_strike", "volume": 1.0 }]
+    },
+    "silbon.kill.lastbreath": {
+      "category": "hostile",
+      "sounds": [{ "name": "sounds/entity/silbon/last_breath", "volume": 1.0 }]
+    },
+    "silbon.hurt": {
+      "category": "hostile",
+      "sounds": [{ "name": "sounds/entity/silbon/hurt", "volume": 1.0 }]
+    },
+    "silbon.death": {
+      "category": "hostile",
+      "sounds": [{ "name": "sounds/entity/silbon/death", "volume": 1.0 }]
+    }
+  }
+}

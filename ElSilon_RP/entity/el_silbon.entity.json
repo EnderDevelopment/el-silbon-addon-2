@@ -1,0 +1,39 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "silbon:el_silbon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/el_silbon"
+      },
+      "geometry": {
+        "default": "geometry.silbon"
+      },
+      "animations": {
+        "walk": "animation.silbon.walk",
+        "whistle": "animation.silbon.whistle_dynamic",
+        "kill_anim": "animation.silbon.kill_anim",
+        "look_at_target": "animation.silbon.look_at_target",
+        "attack": "animation.silbon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "look_at_target",
+          { "walk": "query.modified_move_speed > 0.1" },
+          { "whistle": "!query.is_delayed_attacking && query.ground_speed < 1.0" },
+          { "kill_anim": "query.is_delayed_attacking" },
+          { "attack": "query.is_delayed_attacking" }
+        ]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#3b2d1f",
+        "overlay_color": "#c9b18a"
+      },
+      "enable_attachables": false
+    }
+  }
+}

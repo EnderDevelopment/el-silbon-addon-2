@@ -1,0 +1,74 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.silbon.look_at_target": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "relative_to": { "rotation": "entity" },
+          "rotation": ["query.target_x_rotation(0)", "query.target_y_rotation(0)", 0]
+        }
+      }
+    },
+    "animation.silbon.walk": {
+      "loop": true,
+      "anim_time_update": "query.modified_distance_moved",
+      "bones": {
+        "leftLeg": { "rotation": ["math.cos(query.anim_time * 38.17) * 40", 0, 0] },
+        "rightLeg": { "rotation": ["math.cos(query.anim_time * 38.17 + 180) * 40", 0, 0] },
+        "leftArm": { "rotation": ["math.cos(query.anim_time * 38.17 + 180) * 25", 0, 0] },
+        "rightArm": { "rotation": ["math.cos(query.anim_time * 38.17) * 25", 0, 0] }
+      }
+    },
+    "animation.silbon.whistle_dynamic": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [-18, 0, "math.cos(query.life_time * 220) * 2.5"]
+        },
+        "leftArm": { "rotation": [-72, -22, 0] },
+        "rightArm": { "rotation": [-72, 22, 0] }
+      }
+    },
+    "animation.silbon.attack": {
+      "loop": true,
+      "bones": {
+        "rightArm": { "rotation": ["math.sin(query.anim_time * 60) * -95", 0, 0] }
+      }
+    },
+    "animation.silbon.kill_anim": {
+      "loop": false,
+      "animation_length": 2.0,
+      "bones": {
+        "head": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.3": [-55, 0, 0],
+            "1.0": [-55, 0, 0],
+            "1.6": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.3": [-160, 0, 0],
+            "1.0": [-160, 0, 0],
+            "1.6": [0, 0, 0]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.3": [-160, 0, 0],
+            "1.0": [-160, 0, 0],
+            "1.6": [0, 0, 0]
+          }
+        }
+      },
+      "sound_effects": {
+        "0.2": "kill.strike",
+        "1.1": "kill.lastbreath"
+      }
+    }
+  }
+}
